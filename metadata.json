@@ -1,0 +1,8 @@
+{
+  "name": "Noor Daily",
+  "description": "A modern, minimal Islamic companion for daily Muslim life, featuring prayer times, Quran, learning guides, and more.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
